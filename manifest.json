@@ -1,0 +1,18 @@
+{
+	"manifest_version": 3,
+	"version": "5.8",
+
+	"name": "Genshin Appsample Rightbar Hider",
+	"description": "Adds hider of rightbar in https://genshin-impact-map.appsample.com, update this extension when genshin was updated, version is fixed by version of game",
+	"content_scripts": [
+		{
+			"js": [ "content.js" ],
+			"matches": [ "*://genshin-impact-map.appsample.com/*" ]
+		}
+	],
+	"icons": {
+		"32": "icon/32x32.jpg",
+		"48": "icon/48x48.jpg",
+		"64": "icon/64x64.jpg"
+	}
+}
